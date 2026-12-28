@@ -1,16 +1,17 @@
-# Calcula Corrida
+# Calcula Ganhos
 
-Aplicativo Android para exibir estimativas de valor por quilômetro e por hora a partir dos textos reconhecidos na tela.
+Aplicativo Android para calcular o valor por quilômetro e por hora de uma corrida.
+Informe manualmente o valor oferecido, a distância e o tempo. Os dados da busca do passageiro são opcionais e entram no total. A meta padrão é R$ 2,00/km.
 
-## Baixar no celular
+## Instalar
 
-1. Abra a aba Actions deste repositório e selecione a execução mais recente de Gerar APK.
-2. Na seção Artifacts, baixe CalculaCorrida-APK e extraia o ZIP.
-3. Abra app-debug.apk no Android e siga as instruções de instalação exibidas pelo aparelho.
-4. Abra Calcula Corrida e use o botão para acessar as configurações de acessibilidade. Ative o serviço somente se concordar com seu funcionamento.
+1. Abra Actions no GitHub e selecione a execução bem-sucedida mais recente de Gerar APK.
+2. Baixe o artefato CalculaGanhos-Android.
+3. Extraia o ZIP e abra app-debug.apk no Android.
+4. Após instalar, abra Calcula Ganhos.
 
-O serviço usa capturas periódicas da tela e reconhecimento de texto no aparelho para calcular os valores. A leitura depende do formato exibido pelo aplicativo de corridas. A versão requer Android 11 ou superior.
+O aplicativo não precisa acessar a tela de outros apps. A versão original permanece na pasta CalculaCorrida.
 
-## Compilar localmente
+## Compilar
 
-Com JDK 17, Android SDK 34 e Gradle 8.7 instalados, entre na pasta CalculaCorrida e execute `gradle assembleDebug`. O APK será gerado em app/build/outputs/apk/debug/.
+Com JDK 17, Android SDK 34 e Gradle 8.7, entre em CalculadoraGanhos e execute `gradle :app:assembleDebug`.
