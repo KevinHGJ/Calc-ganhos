@@ -1,0 +1,6 @@
+{
+  "id": "demo-001",
+  "priceBRL": 24.5,
+  "pickup": { "km": 2.5, "minutes": 6 },
+  "trip": { "km": 9, "minutes": 21 }
+}
